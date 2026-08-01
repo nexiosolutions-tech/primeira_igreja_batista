@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primeira Igreja Batista de Raposos</title>
+<meta name="description" content="Primeira Igreja Batista de Raposos — uma família de fé no coração de Raposos, MG. Cultos, contato e pedidos de oração.">
+
+<!-- ======================================================================
+     GUIA RÁPIDO PARA EDIÇÃO
+     Todos os dados marcados com "EDITAR:" abaixo são placeholders.
+     Basta buscar por "EDITAR:" no arquivo (Ctrl+F) para achar tudo
+     que precisa de informação real antes de publicar.
+====================================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/png" href="./src/logo.png">
+
+<style>
+  :root{
+    --ivory: #FAF6EE;
+    --ivory-deep: #F2EAD9;
+    --walnut: #3A2A18;
+    --walnut-soft: #6B5A47;
+    --bronze: #A87A3D;
+    --bronze-light: #D8B67C;
+    --wine: #6E2A34;
+    --wine-dark: #551F27;
+    --line: rgba(58, 42, 24, 0.14);
+    --shadow: 0 20px 50px -25px rgba(58, 42, 24, 0.35);
+    --radius-arch: 200px 200px 8px 8px;
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    *{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+  }
+
+  body{
+    margin:0;
+    background: var(--ivory);
+    color: var(--walnut);
+    font-family: 'Work Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,h2,h3{
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    line-height: 1.08;
+    margin: 0;
+    color: var(--walnut);
+  }
+
+  p{ line-height: 1.65; color: var(--walnut-soft); margin:0; }
+
+  a{ color: inherit; }
+
+  :focus-visible{
+    outline: 3px solid var(--bronze);
+    outline-offset: 3px;
+  }
+
+  .wrap{
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  .eyebrow{
+    font-family:'Work Sans', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--bronze);
+  }
+
+  /* ---------- Arch shape, used as the page's signature motif ---------- */
+  .arch{
+    border-radius: var(--radius-arch);
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(250, 246, 238, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 14px 0;
+  }
+  .nav-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+  }
+  .nav-brand img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display:block;
+  }
+  .nav-brand span{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    color: var(--walnut);
+  }
+  .nav-links{
+    display:flex;
+    gap: 28px;
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .nav-links a{
+    text-decoration:none;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--walnut-soft);
+    transition: color 0.2s ease;
+  }
+  .nav-links a:hover{ color: var(--bronze); }
+  .nav-cta{
+    background: var(--wine);
+    color: #fff !important;
+    padding: 9px 18px;
+    border-radius: 999px;
+    text-decoration:none;
+    font-size: 0.86rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+  }
+  .nav-cta:hover{ background: var(--wine-dark); }
+  .nav-toggle{ display:none; }
+
+  @media (max-width: 780px){
+    .nav-links{ display:none; }
+    .nav-toggle{
+      display:block;
+      background:none;
+      border:none;
+      font-size:1.5rem;
+      color: var(--walnut);
+      cursor:pointer;
+    }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position: relative;
+    overflow: hidden;
+    padding: 88px 0 96px;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+      radial-gradient(circle at 18% 20%, rgba(168,122,61,0.10), transparent 45%),
+      radial-gradient(circle at 85% 12%, rgba(110,42,52,0.08), transparent 40%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap: 26px;
+  }
+  .hero-arch-frame{
+    width: 168px;
+    height: 208px;
+    border: 2px solid var(--bronze);
+    border-radius: var(--radius-arch);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding: 14px;
+    background: #fff;
+    box-shadow: var(--shadow);
+  }
+  .hero-arch-frame img{
+    width:100%;
+    height:100%;
+    object-fit: contain;
+    border-radius: calc(200px - 4px) calc(200px - 4px) 4px 4px;
+  }
+  .hero h1{
+    font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+    max-width: 15ch;
+  }
+  .hero-sub{
+    max-width: 46ch;
+    font-size: 1.05rem;
+  }
+  .hero-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 10px 22px;
+    justify-content:center;
+    font-size: 0.9rem;
+    color: var(--walnut-soft);
+    margin-top: 4px;
+  }
+  .hero-meta span{ display:flex; align-items:center; gap:7px; }
+  .hero-meta svg{ width: 16px; height: 16px; color: var(--bronze); stroke-width: 2; flex:none; }
+  .hero-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 14px;
+    justify-content:center;
+    margin-top: 6px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding: 13px 26px;
+    border-radius: 999px;
+    text-decoration:none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  }
+  .btn svg{ width: 17px; height: 17px; stroke-width: 2; flex:none; }
+  .btn-primary{
+    background: var(--wine);
+    color: #fff;
+  }
+  .btn-primary:hover{ background: var(--wine-dark); transform: translateY(-2px); }
+  .btn-secondary{
+    background: transparent;
+    color: var(--walnut);
+    border: 1.5px solid var(--line);
+  }
+  .btn-secondary:hover{ border-color: var(--bronze); color: var(--bronze); transform: translateY(-2px); }
+
+  /* ---------- Section shell ---------- */
+  section{ padding: 84px 0; }
+  .section-head{
+    max-width: 60ch;
+    margin: 0 auto 48px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    gap: 12px;
+  }
+  .divider{
+    height: 1px;
+    background: var(--line);
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Sobre ---------- */
+  .sobre{ background: var(--ivory-deep); }
+  .sobre-grid{
+    display:grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 56px;
+    align-items:center;
+  }
+  .sobre-number{
+    text-align:center;
+  }
+  .sobre-number .num{
+    font-family:'Fraunces', serif;
+    font-size: 6.5rem;
+    font-weight: 700;
+    color: var(--bronze);
+    line-height:1;
+  }
+  .sobre-number .label{
+    font-size: 0.95rem;
+    color: var(--walnut-soft);
+    margin-top: 6px;
+  }
+  .sobre-text p{ margin-bottom: 16px; }
+  .sobre-text p:last-child{ margin-bottom:0; }
+  .note-box{
+    margin-top: 22px;
+    padding: 16px 18px;
+    background: #fff;
+    border-left: 3px solid var(--bronze);
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+
+  .note-box strong{ color: var(--walnut); }
+
+  @media (max-width: 780px){
+    .sobre-grid{ grid-template-columns: 1fr; gap: 32px; }
+  }
+
+  /* ---------- Cultos ---------- */
+  .cultos-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+  }
+  .culto-card{
+    background:#fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-arch);
+    padding: 40px 26px 30px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+    align-items:center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .culto-card:hover{ transform: translateY(-4px); box-shadow: var(--shadow); }
+  .culto-icon{
+    width: 46px; height:46px;
+    border-radius:50%;
+    background: var(--ivory-deep);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom: 4px;
+  }
+  .culto-icon svg{ width: 22px; height: 22px; color: var(--wine); stroke-width: 1.75; }
+  .culto-card h3{ font-size: 1.15rem; }
+  .culto-time{
+    font-family:'Fraunces', serif;
+    font-size: 1.6rem;
+    color: var(--wine);
+    font-weight: 600;
+  }
+  .culto-card p{ font-size: 0.88rem; }
+
+  /* ---------- Localização ---------- */
+  .local-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items:center;
+  }
+  .local-map{
+    border-radius: 20px;
+    overflow:hidden;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    aspect-ratio: 4/3;
+  }
+  .local-map iframe{ width:100%; height:100%; border:0; display:block; }
+  .local-info{ display:flex; flex-direction:column; gap: 18px; }
+  .local-item{ display:flex; gap: 14px; align-items:flex-start; }
+  .local-item .ic{
+    width: 38px; height:38px; flex:none;
+    border-radius:50%;
+    background: var(--ivory-deep);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .local-item .ic svg{ width: 18px; height: 18px; color: var(--wine); stroke-width: 1.75; }
+  .local-item h3{ font-size: 1rem; margin-bottom: 4px; }
+  .local-item p{ font-size: 0.92rem; }
+
+  @media (max-width: 780px){
+    .local-grid{ grid-template-columns: 1fr; }
+    .local-map{ order: -1; }
+  }
+
+  /* ---------- Contato ---------- */
+  .contato{ background: var(--wine); color:#fff; text-align:center; }
+  .contato h2{ color:#fff; }
+  .contato .section-head p{ color: rgba(255,255,255,0.82); }
+  .contato-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap: 16px;
+    justify-content:center;
+  }
+  .contato .btn-primary{ background:#fff; color: var(--wine); }
+  .contato .btn-primary:hover{ background: var(--bronze-light); }
+  .contato .btn-secondary{ border-color: rgba(255,255,255,0.4); color:#fff; }
+  .contato .btn-secondary:hover{ border-color:#fff; color: var(--bronze-light); }
+
+  /* ---------- Footer ---------- */
+  footer{
+    padding: 40px 0 32px;
+    text-align:center;
+  }
+  .footer-brand{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .footer-brand img{ width: 30px; height:30px; border-radius:50%; }
+  .footer-brand span{ font-family:'Fraunces', serif; font-weight:600; }
+  footer p{ font-size: 0.8rem; }
+  .footer-links{
+    display:flex; gap: 18px; justify-content:center; margin: 14px 0;
+  }
+  .footer-links a{ text-decoration:none; font-size: 0.85rem; color: var(--walnut-soft); }
+  .footer-links a:hover{ color: var(--bronze); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="nav-brand" href="#topo">
+      <img src="./src/logo.png" alt="Logo PIB Raposos">
+      <span>PIB Raposos</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#cultos">Cultos</a></li>
+      <li><a href="#localizacao">Localização</a></li>
+      <li><a href="#contato" class="nav-cta">Fale conosco</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-arch-frame">
+        <img src="./src/logo.png" alt="Primeira Igreja Batista de Raposos">
+      </div>
+      <span class="eyebrow">Desde 1958 · Raposos, MG</span>
+      <h1>Uma família de fé no coração de Raposos</h1>
+      <p class="hero-sub">A Primeira Igreja Batista de Raposos é uma comunidade evangélica tradicional que caminha há 66 anos anunciando o evangelho e acolhendo pessoas no centro da nossa cidade.</p>
+      <div class="hero-meta">
+        <span><i data-lucide="map-pin"></i> Centro de Raposos, MG</span>
+        <span><i data-lucide="calendar-days"></i> Cultos aos domingos e quartas</span>
+        <span><i data-lucide="church"></i> Tradição batista</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/5531973571449?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20PIB%20Raposos%20%F0%9F%99%8F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <!-- EDITAR: link do Instagram -->
+        <a class="btn btn-secondary" href="https://instagram.com/pib.raposos" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-number">
+        <div class="num">66</div>
+        <div class="label">anos de história<br>em Raposos</div>
+      </div>
+      <div class="sobre-text">
+        <span class="eyebrow">Nossa caminhada</span>
+        <h2 style="margin: 10px 0 16px; font-size: 1.7rem;">Fé, tradição e comunidade</h2>
+        <p>Fundada em 1958, a Primeira Igreja Batista de Raposos é uma igreja evangélica tradicional situada no centro da cidade. Ao longo dessas décadas, gerações de famílias encontraram aqui um lugar de fé, acolhimento e comunhão.</p>
+        <p>Em 13 de dezembro de 2025, celebramos mais um marco dessa trajetória: 66 anos anunciando o evangelho em Raposos.</p>
+        <div class="note-box">
+          <strong>Nossa história em construção:</strong> estamos reunindo relatos, registros e memórias da igreja ao longo dos anos. Em breve, essa página trará mais dessa trajetória contada em detalhes.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================= CULTOS ================= -->
+  <section id="cultos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Venha nos visitar</span>
+        <h2>Nossos cultos</h2>
+        <p>Você é muito bem-vindo para adorar conosco. Confira os horários e venha como estiver.</p>
+      </div>
+      <!-- EDITAR: confirme dias, horários e nomes reais dos cultos -->
+      <div class="cultos-grid">
+
+        <div class="culto-card">
+          <div class="culto-icon"><i data-lucide="book-open"></i></div>
+          <h3>Culto de Oração e Estudo Bíblico</h3>
+          <div class="culto-time">Terça e Quinta · 19h30</div>
+          <p>Um momento de aprofundamento na Palavra e intercessão.</p>
+        </div>
+        <div class="culto-card">
+          <div class="culto-icon"><i data-lucide="baby"></i></div>
+          <h3>Escola Bíblica Dominical</h3>
+          <div class="culto-time">Domingo · 9h</div>
+          <p>Ensino bíblico para todas as idades, antes do culto.</p>
+        </div>
+                <div class="culto-card">
+          <div class="culto-icon"><i data-lucide="sunrise"></i></div>
+          <h3>Culto de Celebração</h3>
+          <div class="culto-time">Domingo · 19h30</div>
+          <p>Louvor, palavra e comunhão para toda a família.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ================= LOCALIZAÇÃO ================= -->
+  <section id="localizacao">
+    <div class="wrap local-grid">
+      <div class="local-info">
+        <span class="eyebrow">Onde estamos</span>
+        <h2 style="margin: 10px 0 8px; font-size: 1.7rem;">No centro de Raposos</h2>
+        <div class="local-item">
+          <div class="ic"><i data-lucide="map-pin"></i></div>
+          <div>
+            <h3>Endereço</h3>
+            <!-- EDITAR: endereço completo -->
+            <p>R. Padre Antônio Maria, 104 - Centro, Raposos - MG, 34400-000s</p>
+          </div>
+        </div>
+        <div class="local-item">
+          <div class="ic"><i data-lucide="navigation"></i></div>
+          <div>
+            <h3>Como chegar</h3>
+            <p>Estamos localizados no centro da cidade, de fácil acesso a pé ou de carro.</p>
+          </div>
+        </div>
+        <div class="local-item">
+          <div class="ic"><i data-lucide="heart-handshake"></i></div>
+          <div>
+            <h3>Primeira vez aqui?</h3>
+            <p>Chegue alguns minutos antes — nossa equipe de recepção terá o maior prazer em te receber.</p>
+          </div>
+        </div>
+        <!-- EDITAR: substitua pelo link real do Google Maps -->
+        <a class="btn btn-secondary" style="align-self:flex-start;" href="https://maps.app.goo.gl/TFi9KCnTuU9fBCTf6" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+      </div>
+      <div class="local-map">
+        <!-- EDITAR: troque pelo endereço real no src do mapa -->
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.9786928796334!2d-43.8035007!3d-19.9673983!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa69e16c19182cd%3A0x22c699d6e4f033c9!2sPrimeira%20Igreja%20Batista%20em%20Raposos!5e0!3m2!1spt-BR!2sbr!4v1785588835536!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" style="color: var(--bronze-light);">Estamos aqui para você</span>
+        <h2>Precisa de oração ou quer nos conhecer?</h2>
+        <p>Fale com a gente. Toda mensagem é lida com carinho.</p>
+      </div>
+      <div class="contato-actions">
+        <a class="btn btn-primary" href="https://wa.me/5531900000000?text=Ol%C3%A1!%20Gostaria%20de%20um%20momento%20de%20ora%C3%A7%C3%A3o%20%F0%9F%99%8F" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Pedido de oração via WhatsApp</a>
+        <a class="btn btn-secondary" href="https://instagram.com/pibraposos" target="_blank" rel="noopener"><i data-lucide="camera"></i> Enviar mensagem no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="./src/logo.png" alt="Logo PIB Raposos">
+      <span>Primeira Igreja Batista de Raposos</span>
+    </div>
+    <div class="footer-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#cultos">Cultos</a>
+      <a href="#localizacao">Localização</a>
+      <a href="https://instagram.com/pibraposos" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p>© <span id="ano"></span> Primeira Igreja Batista de Raposos · Raposos, MG</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
