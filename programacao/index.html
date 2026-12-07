@@ -255,7 +255,7 @@ html{scroll-behavior:smooth}
 
     <div class="estado" id="estado">
       <p class="estado-lab" id="estado-lab">Três celebrações</p>
-      <p class="estado-val" id="estado-val">Sábado 19h · Domingo 9h e 19h30</p>
+      <p class="estado-val" id="estado-val">Sábado 19h · Domingo 9h e 19h</p>
       <p class="estado-sub" id="estado-sub">Venha com sua família.</p>
     </div>
 
@@ -376,32 +376,32 @@ html{scroll-behavior:smooth}
     <div class="bloco-head">
       <span class="bloco-dia">Dom 13</span>
       <h2 class="bloco-tit">Culto de Encerramento</h2>
-      <span class="bloco-hora">19h30</span>
+      <span class="bloco-hora">19h</span>
     </div>
     <ul class="linha">
       <li class="item" id="i11">
-        <span class="item-hora">19h30</span>
+        <span class="item-hora">19h00</span>
         <span class="item-corpo">
           <span class="item-tit">Abertura</span>
           <span class="badge-agora"><i class="ponto"></i>Acontecendo agora</span>
         </span>
       </li>
       <li class="item" id="i12">
-        <span class="item-hora">19h40</span>
+        <span class="item-hora">19h10</span>
         <span class="item-corpo">
           <span class="item-tit">Oferta e Ministério de Louvor</span>
           <span class="badge-agora"><i class="ponto"></i>Acontecendo agora</span>
         </span>
       </li>
       <li class="item" id="i13">
-        <span class="item-hora">20h00</span>
+        <span class="item-hora">19h30</span>
         <span class="item-corpo">
           <span class="item-tit">Mensagem</span>
           <span class="badge-agora"><i class="ponto"></i>Acontecendo agora</span>
         </span>
       </li>
       <li class="item" id="i14">
-        <span class="item-hora">21h00</span>
+        <span class="item-hora">20h30</span>
         <span class="item-corpo">
           <span class="item-tit">Encerramento</span>
           <span class="badge-agora"><i class="ponto"></i>Acontecendo agora</span>
@@ -437,13 +437,13 @@ html{scroll-behavior:smooth}
     "2026-12-12T20:40:00",
     "2026-12-13T09:00:00", "2026-12-13T09:10:00", "2026-12-13T09:30:00",
     "2026-12-13T10:20:00",
-    "2026-12-13T19:30:00", "2026-12-13T19:40:00", "2026-12-13T20:00:00",
-    "2026-12-13T21:00:00"
+    "2026-12-13T19:00:00", "2026-12-13T19:10:00", "2026-12-13T19:30:00",
+    "2026-12-13T20:30:00"
   ].map(function(s){ return new Date(s + Z).getTime(); });
 
   // fim de cada bloco: ultimo item do bloco + folga
   var FINS = { 6: "2026-12-12T20:55:00", 10: "2026-12-13T10:50:00",
-               14: "2026-12-13T21:20:00" };
+               14: "2026-12-13T20:50:00" };
   var FIM = INICIOS.map(function(ini, i){
     if (FINS[i]) return new Date(FINS[i] + Z).getTime();
     return INICIOS[i + 1];
